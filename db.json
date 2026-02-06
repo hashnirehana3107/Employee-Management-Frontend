@@ -1,0 +1,28 @@
+{
+  "employees": [
+    {
+      "id": "emp_001",
+      "fullName": "John Silva",
+      "email": "john@mail.com",
+      "phone": "0771234567",
+      "department": "Engineering",
+      "role": "Intern",
+      "employmentType": "Full-Time",
+      "joinDate": "2026-02-01",
+      "salary": 150000,
+      "status": "Active"
+    },
+    {
+      "id": "bd9b",
+      "fullName": "Kiara Fernando",
+      "email": "kiarafrdo@gmail.com",
+      "phone": "0778965789",
+      "department": "IT",
+      "role": "Software Engineering",
+      "employmentType": "Full-Time",
+      "joinDate": "2025-02-03",
+      "salary": 200000,
+      "status": "On Leave"
+    }
+  ]
+}
