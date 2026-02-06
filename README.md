@@ -46,4 +46,6 @@ npm start
 Frontend will run at:
 http://localhost:3000
 
+### Demo Video
+![Demo Video](DemoVideo/Project.mp4)
 
